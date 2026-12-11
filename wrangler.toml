@@ -1,0 +1,9 @@
+name = "telegram-empire-bot"
+main = "worker.js"
+compatibility_date = "2025-05-01"
+
+[vars]
+ADMIN_IDS = "7904135220"
+VIP_CHAT_ID = "-1003893823640"
+CARD_NUMBER = "5022-2916-0875-7660"
+CARD_OWNER = "آرش رضازاده"
