@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: telegram-empire-bot
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: VIP_CHAT_ID
+        sync: false
+      - key: CARD_NUMBER
+        sync: false
+      - key: CARD_OWNER
+        sync: false
+      - key: WEB_PASSWORD
+        sync: false
+      - key: DB_PATH
+        value: /data/group_bot.db
+    disk:
+      name: bot-data
+      mountPath: /data
+      sizeGB: 1
